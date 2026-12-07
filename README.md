@@ -1,2 +1,2 @@
-# EMG_nd_Interface_Pressure_Data_for_Muscle_Fatigue_Assessment
+# EMG_and_Interface_Pressure_Data_for_Muscle_Fatigue_Assessment
 
